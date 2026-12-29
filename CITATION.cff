@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the repository and the specific version used."
+title: "Himalayan SlopeWatch"
+type: software
+authors:
+  - family-names: "Pandey"
+    given-names: "Krish"
+abstract: "An early-stage open-source research initiative exploring satellite-based mountain slope deformation monitoring using concepts inspired by Structural Health Monitoring."
+license: MIT
